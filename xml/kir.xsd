@@ -135,10 +135,12 @@
   <xs:element name="feature">
     <xs:complexType>
       <xs:sequence>
-        <xs:element minOccurs="0" ref="x:translation"/>
         <xs:element minOccurs="0" ref="x:SequenceCoordinates"/>
         <xs:element minOccurs="0" ref="x:cDNACoordinates"/>
-        <xs:element minOccurs="0" ref="x:cDNAindel"/>
+        <xs:choice minOccurs="0">
+          <xs:element ref="x:cDNAindel"/>
+          <xs:element ref="x:translation"/>
+        </xs:choice>
       </xs:sequence>
       <xs:attribute name="featuretype" use="required" type="xs:NCName"/>
       <xs:attribute name="id" use="required" type="xs:decimal"/>
@@ -147,7 +149,6 @@
       <xs:attribute name="status" type="xs:NCName"/>
     </xs:complexType>
   </xs:element>
-  <xs:element name="translation" type="xs:string"/>
   <xs:element name="SequenceCoordinates">
     <xs:complexType>
       <xs:attribute name="end" use="required" type="xs:integer"/>
@@ -169,4 +170,5 @@
       <xs:attribute name="type" use="required" type="xs:NCName"/>
     </xs:complexType>
   </xs:element>
+  <xs:element name="translation" type="xs:string"/>
 </xs:schema>
