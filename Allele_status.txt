@@ -1,6 +1,6 @@
 # file: Allele_status.txt
-# date: 2025-12-10
-# version: IPD-KIR 2.15.0
+# date: 2026-12-16
+# version: IPD-KIR 2.16.0
 # origin: https://github.com/ANHIG/IPDKIR/Allele_status.txt
 # repository: https://raw.githubusercontent.com/ANHIG/IPDKIR/Latest/Allele_status.txt
 # author: IPD Team (ipdsubs@anthonynolan.org)
@@ -68,6 +68,7 @@ KIR2DL1*00204,2,1,Confirmed,1,1047,Full,gDNA
 KIR2DL1*0020501,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL1*0020502,2,1,Confirmed,1,1047,Full,gDNA
 KIR2DL1*0020503,1,1,Unconfirmed,1,1047,Full,gDNA
+KIR2DL1*00206,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL1*00301,1,1,Unconfirmed,1,1047,Full,cDNA
 KIR2DL1*0030201,8,3,Confirmed,1,1047,Full,gDNA
 KIR2DL1*0030202,1,1,Unconfirmed,1,1047,Full,gDNA
@@ -438,6 +439,7 @@ KIR2DL1*1290101,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL1*1290102,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL1*130,2,1,Confirmed,1,1047,Full,gDNA
 KIR2DL1*131,1,1,Unconfirmed,1,1047,Full,gDNA
+KIR2DL1*132,1,1,Unconfirmed,1,1047,Full,cDNA
 KIR2DL2*0010101,3,3,Confirmed,1,1047,Full,gDNA
 KIR2DL2*0010102,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL2*0010103,1,1,Unconfirmed,1,1047,Full,gDNA
@@ -473,6 +475,8 @@ KIR2DL2*013,1,1,Unconfirmed,1,1047,Full,cDNA
 KIR2DL2*014,1,1,Unconfirmed,1,1047,Full,cDNA
 KIR2DL2*015,1,1,Unconfirmed,1,1047,Full,cDNA
 KIR2DL2*016,1,1,Unconfirmed,1,1047,Full,cDNA
+KIR2DL2*017,1,1,Unconfirmed,1,870,Partial,cDNA
+KIR2DL2*018,1,1,Unconfirmed,1,1047,Full,gDNA
 KIR2DL3*0010101,4,4,Confirmed,1,1026,Full,gDNA
 KIR2DL3*0010102,1,1,Unconfirmed,1,1026,Full,gDNA
 KIR2DL3*0010103,1,1,Unconfirmed,1,1026,Full,gDNA
@@ -503,6 +507,8 @@ KIR2DL3*00113,1,1,Unconfirmed,1,1026,Full,cDNA
 KIR2DL3*0020101,3,3,Confirmed,1,1026,Full,gDNA
 KIR2DL3*0020102,1,1,Unconfirmed,1,1026,Full,gDNA
 KIR2DL3*0020103,1,1,Unconfirmed,1,1026,Full,gDNA
+KIR2DL3*00202,1,1,Unconfirmed,1,1026,Full,cDNA
+KIR2DL3*00203,1,1,Unconfirmed,1,1026,Full,gDNA
 KIR2DL3*003,2,2,Confirmed,1,1026,Full,cDNA
 KIR2DL3*004,1,1,Unconfirmed,1,1026,Full,cDNA
 KIR2DL3*00501,3,3,Confirmed,1,1026,Full,gDNA
@@ -543,6 +549,9 @@ KIR2DL3*035,1,1,Unconfirmed,1,1026,Full,cDNA
 KIR2DL3*036,1,1,Unconfirmed,1,1026,Full,gDNA
 KIR2DL3*037,1,1,Unconfirmed,1,1026,Full,cDNA
 KIR2DL3*038,1,1,Unconfirmed,1,1026,Full,gDNA
+KIR2DL3*039,1,1,Unconfirmed,1,1047,Full,gDNA
+KIR2DL3*040,1,1,Unconfirmed,1,1026,Full,cDNA
+KIR2DL3*041,1,1,Unconfirmed,1,1026,Full,gDNA
 KIR2DL4*00101,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*0010201,13,5,Confirmed,1,1134,Full,gDNA
 KIR2DL4*0010202,1,1,Unconfirmed,1,1134,Full,gDNA
@@ -589,6 +598,7 @@ KIR2DL4*0080105,1,1,Unconfirmed,1,1133,Full,gDNA
 KIR2DL4*0080106,1,1,Unconfirmed,1,1133,Full,gDNA
 KIR2DL4*0080107,2,1,Confirmed,1,1133,Full,gDNA
 KIR2DL4*0080108,1,1,Unconfirmed,1,1133,Full,gDNA
+KIR2DL4*0080109,1,1,Unconfirmed,1,1133,Full,gDNA
 KIR2DL4*0080201,3,2,Confirmed,1,1133,Full,gDNA
 KIR2DL4*0080202,1,1,Unconfirmed,29,1133,Partial,gDNA
 KIR2DL4*0080203,1,1,Unconfirmed,1,1133,Full,gDNA
@@ -635,7 +645,8 @@ KIR2DL4*032,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*033,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*034,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*035,1,1,Unconfirmed,1,1133,Full,cDNA
-KIR2DL4*036,1,1,Unconfirmed,1,1134,Full,cDNA
+KIR2DL4*03601,1,1,Unconfirmed,1,1134,Full,cDNA
+KIR2DL4*03602,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*037,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*038,1,1,Unconfirmed,1,1134,Full,cDNA
 KIR2DL4*039,1,1,Unconfirmed,1,1134,Full,cDNA
@@ -802,6 +813,7 @@ KIR2DP1*0020124,2,1,Confirmed,1,1049,Full,gDNA
 KIR2DP1*0020125,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0020126,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0020127,1,1,Unconfirmed,1,1049,Full,gDNA
+KIR2DP1*0020128,1,1,Unconfirmed,1,1046,Full,gDNA
 KIR2DP1*00202,1,1,Unconfirmed,1,1049,Full,cDNA
 KIR2DP1*0020301,4,2,Confirmed,1,1049,Full,gDNA
 KIR2DP1*0020302,2,1,Confirmed,1,1049,Full,gDNA
@@ -821,6 +833,7 @@ KIR2DP1*00302,2,1,Confirmed,1,1049,Full,gDNA
 KIR2DP1*00303,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0040101,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0040102,2,1,Confirmed,1,1049,Full,gDNA
+KIR2DP1*0040103,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*007,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0080101,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*0080102,1,1,Unconfirmed,1,1049,Full,gDNA
@@ -869,6 +882,8 @@ KIR2DP1*035,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*036,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*037,1,1,Unconfirmed,1,1049,Full,gDNA
 KIR2DP1*038,1,1,Unconfirmed,1,1049,Full,cDNA
+KIR2DP1*039,1,1,Unconfirmed,1,1049,Full,cDNA
+KIR2DP1*040,1,1,Unconfirmed,1,1049,Full,cDNA
 KIR2DS1*001,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS1*0020101,2,2,Confirmed,1,915,Full,gDNA
 KIR2DS1*0020102,1,1,Unconfirmed,1,915,Full,gDNA
@@ -996,6 +1011,7 @@ KIR2DS2*0210101,2,1,Confirmed,1,915,Full,gDNA
 KIR2DS2*0210102,1,1,Unconfirmed,1,915,Full,gDNA
 KIR2DS2*0210103,1,1,Unconfirmed,1,915,Full,gDNA
 KIR2DS2*022,1,1,Unconfirmed,1,915,Full,cDNA
+KIR2DS2*023,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS3*00101,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS3*00102,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS3*0010301,6,4,Confirmed,1,915,Full,gDNA
@@ -1109,6 +1125,10 @@ KIR2DS4*022,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS4*023,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS4*024,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS4*025,1,1,Unconfirmed,1,915,Full,cDNA
+KIR2DS4*026,1,1,Unconfirmed,1,893,Full,cDNA
+KIR2DS4*027,1,1,Unconfirmed,1,915,Full,gDNA
+KIR2DS4*028,1,1,Unconfirmed,1,893,Full,gDNA
+KIR2DS4*029,1,1,Unconfirmed,1,893,Full,cDNA
 KIR2DS5*001,1,1,Unconfirmed,1,915,Full,cDNA
 KIR2DS5*0020101,3,3,Confirmed,1,915,Full,gDNA
 KIR2DS5*0020102,1,1,Unconfirmed,1,915,Full,gDNA
@@ -1197,6 +1217,7 @@ KIR2DS5*035,1,1,Unconfirmed,1,915,Full,gDNA
 KIR2DS5*036,1,1,Unconfirmed,1,915,Full,gDNA
 KIR2DS5*037,1,1,Unconfirmed,1,915,Full,gDNA
 KIR2DS5*038,1,1,Unconfirmed,1,915,Full,cDNA
+KIR2DS5*039,1,1,Unconfirmed,1,915,Full,cDNA
 KIR3DL1*0010101,6,6,Confirmed,1,1335,Full,gDNA
 KIR3DL1*0010102,2,2,Confirmed,1,1335,Full,gDNA
 KIR3DL1*0010103,1,1,Unconfirmed,1,1335,Full,gDNA
@@ -1449,7 +1470,7 @@ KIR3DL1*117,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*118,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*1190101,1,1,Unconfirmed,1,1335,Full,gDNA
 KIR3DL1*1190102,1,1,Unconfirmed,1,1335,Full,gDNA
-KIR3DL1*120,1,1,Unconfirmed,1,1335,Full,cDNA
+KIR3DL1*120,2,2,Confirmed,1,1335,Full,cDNA
 KIR3DL1*121,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*137,2,1,Confirmed,1,1335,Full,gDNA
 KIR3DL1*138,2,1,Confirmed,1,1335,Full,gDNA
@@ -1516,6 +1537,9 @@ KIR3DL1*182,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*183,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*184,1,1,Unconfirmed,1,1335,Full,cDNA
 KIR3DL1*185,1,1,Unconfirmed,1,1335,Full,cDNA
+KIR3DL1*186,1,1,Unconfirmed,1,1368,Full,cDNA
+KIR3DL1*187,1,1,Unconfirmed,1,1335,Full,cDNA
+KIR3DL1*188,1,1,Unconfirmed,1,1335,Full,gDNA
 KIR3DL2*0010101,10,3,Confirmed,1,1368,Full,gDNA
 KIR3DL2*0010102,1,1,Unconfirmed,1,1368,Full,gDNA
 KIR3DL2*0010103,1,1,Unconfirmed,1,1368,Full,gDNA
@@ -1624,7 +1648,8 @@ KIR3DL2*01302,1,1,Unconfirmed,1,1368,Full,cDNA
 KIR3DL2*01303,1,1,Unconfirmed,1,1368,Full,cDNA
 KIR3DL2*014,1,1,Unconfirmed,31,1368,Partial,cDNA
 KIR3DL2*015,2,2,Confirmed,1,1368,Full,cDNA
-KIR3DL2*016,2,2,Confirmed,1,1368,Full,cDNA
+KIR3DL2*01601,2,2,Confirmed,1,1368,Full,cDNA
+KIR3DL2*01602,1,1,Unconfirmed,1,1368,Full,cDNA
 KIR3DL2*017,1,1,Unconfirmed,35,1361,Partial,cDNA
 KIR3DL2*0180101,2,2,Confirmed,1,1368,Full,gDNA
 KIR3DL2*0180102,2,1,Confirmed,1,1368,Full,gDNA
@@ -1635,7 +1660,7 @@ KIR3DL2*02101,3,2,Confirmed,1,1368,Full,cDNA
 KIR3DL2*02102,2,2,Confirmed,1,1368,Full,cDNA
 KIR3DL2*022,1,1,Unconfirmed,1,1368,Full,cDNA
 KIR3DL2*023,3,3,Confirmed,1,1368,Full,gDNA
-KIR3DL2*024,1,1,Unconfirmed,71,1368,Partial,cDNA
+KIR3DL2*024,2,2,Confirmed,1,1368,Full,gDNA
 KIR3DL2*025,2,2,Confirmed,1,1368,Full,cDNA
 KIR3DL2*026,1,1,Unconfirmed,71,1368,Partial,cDNA
 KIR3DL2*027,1,1,Unconfirmed,71,1368,Partial,cDNA
@@ -1772,6 +1797,13 @@ KIR3DL2*144,1,1,Unconfirmed,1,1368,Full,gDNA
 KIR3DL2*145,1,1,Unconfirmed,1,1368,Full,gDNA
 KIR3DL2*146,1,1,Unconfirmed,1,1368,Full,cDNA
 KIR3DL2*147,1,1,Unconfirmed,1,1368,Full,cDNA
+KIR3DL2*148,1,1,Unconfirmed,1,1368,Full,gDNA
+KIR3DL2*149,1,1,Unconfirmed,1,1368,Full,cDNA
+KIR3DL2*150,1,1,Unconfirmed,1,1158,Partial,cDNA
+KIR3DL2*151,1,1,Unconfirmed,1,1368,Full,gDNA
+KIR3DL2*152,1,1,Unconfirmed,1,1368,Full,gDNA
+KIR3DL2*153,1,1,Unconfirmed,1,1368,Full,gDNA
+KIR3DL2*154,1,1,Unconfirmed,1,1368,Full,gDNA
 KIR3DL3*0010101,6,5,Confirmed,1,1233,Full,gDNA
 KIR3DL3*0010102,2,1,Confirmed,1,1233,Full,gDNA
 KIR3DL3*0010103,1,1,Unconfirmed,1,1233,Full,gDNA
@@ -1816,6 +1848,7 @@ KIR3DL3*0030112,2,1,Confirmed,1,1233,Full,gDNA
 KIR3DL3*00302,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*00303,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*00304,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*00305,1,1,Unconfirmed,1,1233,Full,gDNA
 KIR3DL3*00401,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*0040201,4,3,Confirmed,1,1233,Full,gDNA
 KIR3DL3*0040202,1,1,Unconfirmed,1,1233,Full,gDNA
@@ -1847,6 +1880,7 @@ KIR3DL3*00903,1,1,Unconfirmed,71,1233,Partial,cDNA
 KIR3DL3*00904,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*00905,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*00906,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*00907,1,1,Unconfirmed,1,1233,Full,gDNA
 KIR3DL3*01001,3,3,Confirmed,1,1233,Full,gDNA
 KIR3DL3*01002,3,3,Confirmed,1,1233,Full,gDNA
 KIR3DL3*01003,1,1,Unconfirmed,1,1233,Full,cDNA
@@ -1889,6 +1923,7 @@ KIR3DL3*01414,1,1,Unconfirmed,1,1233,Full,gDNA
 KIR3DL3*01501,3,3,Confirmed,1,1233,Full,gDNA
 KIR3DL3*01502,3,3,Confirmed,1,1233,Full,gDNA
 KIR3DL3*01503,2,2,Confirmed,1,1233,Full,gDNA
+KIR3DL3*01504,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*01601,2,2,Confirmed,1,1233,Full,cDNA
 KIR3DL3*01602,1,1,Unconfirmed,71,1233,Partial,cDNA
 KIR3DL3*01701,3,3,Confirmed,1,1233,Full,gDNA
@@ -2010,6 +2045,16 @@ KIR3DL3*118,2,2,Confirmed,1,1233,Full,cDNA
 KIR3DL3*119,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*120,1,1,Unconfirmed,1,1233,Full,cDNA
 KIR3DL3*121,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*122,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*123,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*12401,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*12402,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*125,1,1,Unconfirmed,1,1233,Full,gDNA
+KIR3DL3*12601,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*12602,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*127,1,1,Unconfirmed,1,1233,Full,cDNA
+KIR3DL3*128N,1,1,Unconfirmed,1,1233,Full,gDNA
+KIR3DL3*129,1,1,Unconfirmed,1,1233,Full,gDNA
 KIR3DP1*0010101,2,3,Confirmed,1,949,Full,gDNA
 KIR3DP1*0010102,1,1,Unconfirmed,1,949,Full,gDNA
 KIR3DP1*0010103,1,1,Unconfirmed,1,949,Full,gDNA
@@ -2060,6 +2105,7 @@ KIR3DP1*00317,1,1,Unconfirmed,1,913,Full,gDNA
 KIR3DP1*00318,2,1,Confirmed,1,913,Full,gDNA
 KIR3DP1*00319,2,1,Confirmed,1,913,Full,gDNA
 KIR3DP1*00320,2,1,Confirmed,1,913,Full,gDNA
+KIR3DP1*00321,1,1,Unconfirmed,1,913,Full,cDNA
 KIR3DP1*004,2,1,Confirmed,1,949,Full,cDNA
 KIR3DP1*00501,3,2,Confirmed,1,913,Full,gDNA
 KIR3DP1*00502,1,1,Unconfirmed,1,913,Full,gDNA
@@ -2147,7 +2193,7 @@ KIR3DP1*051,2,1,Confirmed,1,913,Full,gDNA
 KIR3DP1*052,2,1,Confirmed,1,913,Full,gDNA
 KIR3DP1*053,1,1,Unconfirmed,1,913,Full,cDNA
 KIR3DP1*054,1,1,Unconfirmed,1,913,Full,cDNA
-KIR3DP1*055,1,1,Unconfirmed,1,913,Full,cDNA
+KIR3DP1*055,2,2,Confirmed,1,913,Full,cDNA
 KIR3DP1*0560101,2,2,Confirmed,1,913,Full,gDNA
 KIR3DP1*0560102,1,1,Unconfirmed,1,913,Full,gDNA
 KIR3DP1*05602,2,1,Confirmed,1,913,Full,gDNA
@@ -2198,6 +2244,7 @@ KIR3DP1*091,1,1,Unconfirmed,1,913,Full,gDNA
 KIR3DP1*092,2,1,Confirmed,1,913,Full,gDNA
 KIR3DP1*093,1,1,Unconfirmed,1,912,Full,gDNA
 KIR3DP1*094,2,1,Confirmed,1,913,Full,gDNA
+KIR3DP1*095,1,1,Unconfirmed,1,912,Full,cDNA
 KIR3DS1*010,1,1,Unconfirmed,1,1164,Full,cDNA
 KIR3DS1*011,1,1,Unconfirmed,1,1149,Partial,cDNA
 KIR3DS1*012,1,1,Unconfirmed,1,1149,Partial,cDNA
@@ -2247,6 +2294,7 @@ KIR3DS1*01312,1,1,Unconfirmed,1,1165,Full,gDNA
 KIR3DS1*01313,2,1,Confirmed,1,1165,Full,gDNA
 KIR3DS1*01314,1,1,Unconfirmed,1,1165,Full,gDNA
 KIR3DS1*01315,1,1,Unconfirmed,1,1165,Full,gDNA
+KIR3DS1*01316,1,1,Unconfirmed,1,1165,Full,cDNA
 KIR3DS1*014,4,3,Confirmed,1,1165,Full,cDNA
 KIR3DS1*045,1,1,Unconfirmed,1,1165,Full,cDNA
 KIR3DS1*046,1,1,Unconfirmed,1,1165,Full,cDNA

@@ -1,6 +1,6 @@
 # file: Deleted_alleles.txt
-# date: 2025-12-10
-# version: IPD-KIR 2.15.0
+# date: 2026-12-16
+# version: IPD-KIR 2.16.0
 # origin: https://github.com/ANHIG/IPDKIR/Deleted_alleles.txt
 # repository: https://raw.githubusercontent.com/ANHIG/IPDKIR/Latest/Deleted_alleles.txt
 # author: IPD Team (ipdsubs@anthonynolan.org)

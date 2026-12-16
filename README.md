@@ -29,6 +29,7 @@ This directory contains data for the IPD-KIR Sequence Database. The database pro
 * Updated: 13 December 2023,  Release 2.13.0
 * Updated: 20 December 2024,  Release 2.14.0
 * Updated: 10 December 2025,  Release 2.15.0
+* Updated: 16 December 2026,  Release 2.16.0
 
 
 Files are currently provided for the nucleotide and protein sequences in FASTA, PIR and MSF format.
