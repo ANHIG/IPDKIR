@@ -84,11 +84,17 @@ As of release 2.13.0 the following changes have been made to the kir.xml:
 * <ethnicity> and <sample_ethnicity> tags will be changed to <ancestry> and <sample_ancestry> tags respectively.
 * The <releaseversions> tag has the additional "releasecomments" attribute which includes information changes to the allele in this release.
 
+Allele List Folder
+
+Lists of alleles for different versions of the database are now included in this single folder due to the large number of files.
+
+These filenames take the format Allelelist.XXXX.txt with the XXXX in the file denotes a particular release. These files are a csv format detailing for each allele the official name used in each release of the database.
+
 ### Other Files
 
 The top-level directory contains the following lists; 
 
-* Allelelist.txt and Allelelist.XXXX.txt - a csv file listed all alleles named at the time of the release, the XXXX in the file denotes a particular release. Allelelist.txt is a copy of the latest version.
+* Allelelist.txt - a csv file listing all alleles named at the time of the latest release.
 * Deleted_alleles.txt - a csv file detailing all deleted allele names, with reasons for the deletion. This list also includes details of any suffix changes. 
 * KIR.dat - An EMBL-ENA style format file containing data from the IPD-KIR Database, see http://www.ebi.ac.uk/ipd/imgt/hla/docs/manual.html for further details.
 * KIR_gen.fasta - a copy of the file in the fasta directory, includes the DNA sequence for all alleles, which have genomic sequences available. 
