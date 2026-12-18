@@ -92,7 +92,7 @@ These filenames take the format Allelelist.XXXX.txt with the XXXX in the file de
 
 ### Other Files
 
-The top-level directory contains the following lists; 
+The top-level directory contains the following files; 
 
 * Allelelist.txt - a csv file listing all alleles named at the time of the latest release.
 * Deleted_alleles.txt - a csv file detailing all deleted allele names, with reasons for the deletion. This list also includes details of any suffix changes. 
