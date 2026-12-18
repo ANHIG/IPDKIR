@@ -9,6 +9,6 @@ MD5 (kir_prot.fasta) = 6959cffde5d1e998292e292ab676c5dc
 MD5 (kir.dat) = 133fc40508f3a0fe7e53252a617cae92
 MD5 (LICENCE.md) = 5337cf9fe06e54111f7dfda737ebbabe
 MD5 (Manual.md) = c0cd3eaed1256865377e3ada881c70cf
-MD5 (README.md) = 3acb275d202eef8991a8df89df0b629b
+MD5 (README.md) = 6d1b077d53c72808c0bdab963516f254
 MD5 (release_version.txt) = 54deaa669f31f31ca6d7735c7877fbdf
 MD5 (version_report.txt) = cb60c9d7daa1892b2aca138285a03aa8
